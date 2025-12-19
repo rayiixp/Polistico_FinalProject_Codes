@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "419773772378",
+    "firebase_url": "https://polistico-chicken-6cded-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "polistico-chicken-6cded",
+    "storage_bucket": "polistico-chicken-6cded.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:419773772378:android:b46a98909dd287212d1e63",
+        "android_client_info": {
+          "package_name": "com.example.polistico_flutter_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeVtjusSL2zhrlIyaNjHanW3AVvWDzNZI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
